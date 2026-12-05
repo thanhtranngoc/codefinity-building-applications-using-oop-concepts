@@ -32,18 +32,27 @@ main.py
 -e 
 ## File: main.py
 ````
-class Cat:
-    def __init__(self, name, color, weight):
-        self.name = name
-        self.color = color
-        self.weight = weight
-
-    #def display_greeting()
-    
-garfield=Cat ("Garfield", "ginger", 4.3)
-greeting = 'Hi Garfield!'
-#garfield.weight = 2
-print(f"{greeting},{garfield.name}!")
 
 
-````
+class Airplane:
+    def __init__(self, model, airline):
+        self.model = model
+        self.airline = airline
+#instance method   
+    def describe(self):
+        #description = This is Boeing 737 operated by Delta Airlines
+        return (f"This is a {self.model} operated by {self.airline}.")
+        #description = boeing.describe()
+# creating boeing as an object     
+boeing = Airplane(model="Boeing 737", airline = "Delta Airlines") 
+description = boeing.describe()
+print(boeing.describe())   
+
+class UserProfile:
+    def__init__(self, username, email, age):
+    self.username = username
+    self.email = email
+    self.age = age
+    def update_email(self, new_email):
+        self.email += ''+ new_email
+        return f"Update to : {self.email}"````

@@ -1,14 +1,12 @@
-class Cat:
-    def __init__(self, name, color, weight):
-        self.name = name
-        self.color = color
-        self.weight = weight
-
-    #def display_greeting()
-    
-garfield=Cat ("Garfield", "ginger", 4.3)
-greeting = 'Hi Garfield!'
-#garfield.weight = 2
-print(f"{greeting},{garfield.name}!")
 
 
+   
+
+class UserProfile:
+    def __init__(self, username, email, age):
+        self.username = username
+        self.email = email
+        self.age = age
+    def update_email(self, new_email):
+        self.email =  new_email
+        return f"Update to : {self.email}"
