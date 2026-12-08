@@ -33,18 +33,16 @@ main.py
 ## File: main.py
 ````
 
-
-   
-
-class Video:
-    def __init__(self, title, duration, resolution):
+class Publication:
+    def __init__(self, title):
         self.title = title
-        self.duration = duration
-        self.resolution = resolution
-        #def video_instance():
-    def __str__(self):
-        return f"Video Title: {self.title}, Duration: {self.duration} minutes, Resolution: {self.resolution}"
+        #print("Title from Publication")
+    def print_title(self):
+        print(f" {self.title}")
+
+# The Article class inherits from the Publication class
+class Article(Publication):
+    pass
     
-    
-video_instance = Video("python", 45, 1080p)
-print(video_instance)````
+article = Article(' Inheritance in Python')      
+article.print_title()````
