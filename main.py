@@ -1,14 +1,19 @@
-
-class Publication:
-    def __init__(self, title):
-        self.title = title
-        #print("Title from Publication")
-    def print_title(self):
-        print(f"title: {self.title}")
+class Product:
+    def __init__(self, name):
+        self.name = name
+        
+        def speak(self):
+            return f"{self.name} n."
+class Electronics(Product):
+    def play(self):
+        return f"{self.name} this is an electronic product."    
+class Clothing(Product):
+    def play(self):
+        return f"{self.name} this is a clothing product."
 
 # The Article class inherits from the Publication class
-class Article(Publication):
-    pass
+#class Article(Publication):
+    #pass
     
-article = Article('Inheritance in Python')      
-article.print_title()
+#article = Article('Inheritance in Python')      
+#article.print_title()
